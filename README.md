@@ -1,5 +1,11 @@
 # my.golang
 
+### 创建项目myapp
+go mod init myapp
+
+### 安装依赖
+go get github.com/labstack/echo/v4
+
 ### 运行
 当前目录，打开命令行，输入“go.exe”
 ### 版本支持
@@ -11,3 +17,5 @@ go env -w GOPROXY=https://goproxy.cn,direct
 
 go env -w GOPROXY=https://mirrors.aliyun.com/goproxy,direct
 ```
+
+
