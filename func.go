@@ -2,7 +2,7 @@ package main
 
 import "strconv"
 
-func main() {
+func main1() {
 	info := myInfo()
 	name, age := myInfo1()
 	info = "My name is " + name + ",I'm " + strconv.Itoa(age) + " years old"
